@@ -2,16 +2,16 @@
 
 This repository contains my personal preferences and style choices in one place, recorded so AI tools and agents can have ample context to approach tasks in a way more similar to how I prefer to do them.
 
-The most useful part so far is `CODING_STYLE.md`, which helps Python libraries and CLIs take the shape I like. I like useful domain classes, public workflow steps I can work through in a notebook, and one clear API rather than a collection of aliases. That does not mean rejecting a list because I happened to use a tuple in an example. Those distinctions are the point of writing my preferences down.
+The most useful part so far is `CODING.md`, which helps Python libraries and CLIs take the shape I like. I like useful domain classes, public workflow steps I can work through in a notebook, and one clear API rather than a collection of aliases. That does not mean rejecting a list because I happened to use a tuple in an example. Those distinctions are the point of writing my preferences down.
 
 This is not an attempt to define a best-practices guide for either writing software or conducting science.
 
 ## What's here
 
-* **`AGENTS.md`** is the short operational version intended to be given directly to coding agents. It focuses on the relatively small number of preferences that most strongly distinguish my style from an agent's normal defaults.
-* **`CODING_STYLE.md`** is the longer reference. It contains additional detail, rationale, examples, and preferences that would be unnecessarily expensive or distracting to include in every agent context.
+* **`CODING.md`** describes Jason Weirather's coding style, with preferences, rationale, and examples for humans and coding agents.
+* **`CHARTER.md`** defines the purpose and constraints of HUMAN.md as a project.
 
-`CODING_STYLE.md` is the fuller description of the style. `AGENTS.md` is a deliberately compressed representation intended for routine use.
+`CODING.md` explains how to use charters in coding projects. The `CHARTER.md` here is specifically for keeping HUMAN.md in scope, not a set of constraints to apply to every project that uses my coding style.
 
 ## How was this made?
 
@@ -76,11 +76,11 @@ The useful artifact at the end should describe **you**.
 
 ## Using it
 
-For tools that understand the `AGENTS.md` convention, the root `AGENTS.md` can be used directly.
+`CODING.md` can be shared directly with humans and coding agents.
 
 It can also serve as a source for whatever project-level or global instruction mechanism a particular coding agent supports.
 
-The longer `CODING_STYLE.md` is primarily a more comprehensive reference for situations where additional context is useful. I don't expect it to be required reading for every agent invocation, but it might be kind of nice to include when asking an agent for a big batch of boilerplate.
+`CODING.md` is a reference for situations where additional context is useful. I don't expect it to be required reading for every agent invocation, but it might be kind of nice to include when asking an agent for a big batch of boilerplate.
 
 Because these preferences will evolve, the repository history and tagged releases can also serve as snapshots of the style at a particular point in time.
 
@@ -88,7 +88,7 @@ Because these preferences will evolve, the repository history and tagged release
 
 New preferences should improve a real decision, not just add more instructions. Use concrete examples to ask where two reasonable designs differ, and keep "strong preference," "context-dependent," and "no preference" distinct.
 
-Revise the affected rule when an answer clarifies it instead of appending a contradictory exception elsewhere. Carry the strongest operational distinctions into `AGENTS.md`; keep rationale and examples in `CODING_STYLE.md`. Neither document should tell an agent to do the opposite of the other.
+Revise the affected rule when an answer clarifies it instead of appending a contradictory exception elsewhere.
 
 Do not fill unanswered questions with conventional advice and attribute it to me. Historical code is useful evidence for questions, not a specification of how I want new code written. The guide should describe choices I would endorse now.
 
