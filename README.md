@@ -9,9 +9,7 @@ This is not an attempt to define a best-practices guide for either writing softw
 ## What's here
 
 * **`CODING.md`** describes Jason Weirather's coding style, with preferences, rationale, and examples for humans and coding agents.
-* **`CHARTER.md`** defines the purpose and constraints of HUMAN.md as a project.
-
-`CODING.md` explains how to use charters in coding projects. The `CHARTER.md` here is specifically for keeping HUMAN.md in scope, not a set of constraints to apply to every project that uses my coding style.
+* **`CHARTER.md`** defines the pillars and boundaries of the HUMAN.md project. It can also serve as an example of a charter; guidance on writing one lives in `CODING.md`.
 
 ## How was this made?
 
