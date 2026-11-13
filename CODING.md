@@ -681,6 +681,14 @@ A simple reference implementation confined to tests can be useful for checking a
 
 Run the relevant tests and configured checks before completing a task, and report what was actually checked.
 
+## Repository examples and demonstration data
+
+I have a strong preference for examples in reusable projects to be either explicitly generic or based on a vetted or generated example dataset included with the repository. Never borrow actual names, identifiers, file paths, or organizational details from my research, work, or other operational projects to make an example feel realistic. This includes study and dataset names, sample or cohort identifiers, model filenames, and directory structures, even when those details are available in a conversation, notebook, uploaded file, or local environment.
+
+Apply this preference to documentation, README commands, tutorials, CLI help, example configurations and scripts, docstrings, test fixtures, and sample outputs. For illustrative examples, use unmistakably generic names and paths such as `input.ome.tif`, `sample_001`, and `example_model`. For executable examples, provide a small synthetic fixture or a reviewed, redistributable demonstration dataset as part of the repository, and use only the identifiers belonging to it. Do not lightly disguise real operational names or silently copy private data into fixtures.
+
+Keep commands or configurations involving real operational data in their explicitly intended working context, not in reusable project examples. Before delivering changes, review affected examples for identifiers borrowed from the surrounding task or conversation. The point is to keep a general-purpose tool independent of the particular work that motivated it, not to conceal legitimate software dependencies or published methods.
+
 ## Scientific and sophisticated computational code
 
 Prefer well-established foundational scientific Python libraries over more specialized dependencies whenever they can express the required computation clearly and correctly.
