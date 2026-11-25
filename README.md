@@ -9,6 +9,7 @@ This is not an attempt to define a best-practices guide for either writing softw
 ## What's here
 
 * **`CODING.md`** describes Jason Weirather's coding style, with preferences, rationale, and examples for humans and coding agents.
+* **`ANALYSIS.md`** describes my bioinformatics analysis workflow: project folders, JupyterLab notebooks, environments, provenance boundaries, and visualization preferences.
 * **`CHARTER.md`** defines the pillars and boundaries of the HUMAN.md project. It can also serve as an example of a charter; guidance on writing one lives in `CODING.md`.
 
 ## How was this made?
@@ -74,11 +75,13 @@ The useful artifact at the end should describe **you**.
 
 ## Using it
 
-`CODING.md` can be shared directly with humans and coding agents.
+`CODING.md` and `ANALYSIS.md` can be shared directly with humans and agents.
 
-It can also serve as a source for whatever project-level or global instruction mechanism a particular coding agent supports.
+Use `CODING.md` for reusable software and repository design, and `ANALYSIS.md` for bioinformatics analysis and notebook workflows. They can be used together when an analysis develops into reusable software.
 
-`CODING.md` is a reference for situations where additional context is useful. I don't expect it to be required reading for every agent invocation, but it might be kind of nice to include when asking an agent for a big batch of boilerplate.
+They can also serve as sources for whatever project-level or global instruction mechanism a particular agent supports.
+
+These guides are references for situations where additional context is useful. I don't expect them to be required reading for every agent invocation, but it might be kind of nice to include the relevant guide when asking an agent to start some work.
 
 Because these preferences will evolve, the repository history and tagged releases can also serve as snapshots of the style at a particular point in time.
 
@@ -92,7 +95,7 @@ Do not fill unanswered questions with conventional advice and attribute it to me
 
 ## What's next?
 
-I think a writing style guide and a scientific method style guide would also be useful.
+`ANALYSIS.md` starts with my analysis workflow and visualization preferences. I would like to expand it with scientific-method preferences as I articulate them, and add a writing style guide.
 
 ## License
 
