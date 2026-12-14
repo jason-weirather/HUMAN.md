@@ -1,6 +1,6 @@
 # Bioinformatics Analysis Preferences for Jason L Weirather
 
-This document records my working preferences for bioinformatics and scientific data analysis: project organization, notebooks, environments, provenance, and visualization. It is a companion to [CODING.md](CODING.md), which covers implementation style and reusable software.
+This document records my working preferences for bioinformatics and scientific data analysis: project organization, notebooks, environments, provenance, batch handling, and visualization. It is a companion to [CODING.md](CODING.md), which covers implementation style and reusable software.
 
 These are preferred defaults. Explicit task instructions and project-specific requirements take precedence. Keep flexible conventions flexible, and distinguish preferences I have expressed from choices that still need to be made for a particular analysis.
 
@@ -57,6 +57,14 @@ For illustration, the following could live under a generic project folder. These
 | `PROCESSING/003. Analyze measurements.ipynb` | Carry out the analysis. |
 | `PROCESSING/004. Plot results.ipynb` | Make figures from the downstream results. |
 
+## Batch correction and annotation
+
+I like well-normalized signal data and welcome batch correction when it improves comparability or enables the analysis. I do not treat signal-level batch correction as a prerequisite for every analysis.
+
+When the same biological populations or structures can be reliably identified within each batch, I am comfortable annotating the batches independently using consistent biological definitions and then combining comparable downstream measurements. For example, differences in cytometry marker intensities between batches may be easier to accommodate during cell population annotation than through signal-level correction. The resulting population frequencies may be comparable even when the underlying marker intensities are not.
+
+In these cases, retain batch labels and perform a post-annotation assessment of batch effects on the measurements and scientific contrasts that matter to the study. If meaningful batch-associated bias remains, address it at the appropriate stage of the analysis. Consider the magnitude and uncertainty of any differences, rather than treating a non-significant batch association as proof of comparability. Keep the approach as simple as the scientific question permits.
+
 ## Visualization
 
 ### Plotting libraries
@@ -109,6 +117,6 @@ The color-legend dots are larger and fully opaque, while the plotted points reta
 
 ## Growing this guide
 
-This is an initial record of my workflow and visualization preferences. Expand it with choices I express or confirm, and revise the affected guidance when those choices become clearer.
+This is a record of my workflow, scientific analysis, and visualization preferences. Expand it with choices I express or confirm, and revise the affected guidance when those choices become clearer.
 
 Statistical tests, model choices, multiple-testing policies, and similar scientific decisions depend on the question and data. Do not turn one project's choices into universal personal defaults or fill gaps in this guide with conventional advice attributed to me.
