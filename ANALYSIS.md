@@ -20,11 +20,17 @@ JupyterLab notebooks are my normal analysis workspace. Put reasonably separable 
 
 Choose notebook boundaries around meaningful stages such as ingestion, inspection, analysis, and visualization. Keep related small operations together. When adding work to an existing project, follow its numbering and naming conventions.
 
+Keep analysis code in readable notebook cells. I want to see the inputs, transformations, and intermediate results as I work through the analysis. Define small analysis-specific helpers in the notebook. Avoid standalone Python scripts and loose helper modules that hide the work behind a command or import.
+
+When code warrants reuse or becomes too substantial to keep readable in a notebook, develop it as a proper package following [CODING.md](CODING.md). Keep the analysis decisions and calls to the package visible in the notebook.
+
 For exploratory analysis, give me notebook-ready code with visible intermediate results where useful. [Notebook first when exploring](CODING.md#notebook-first-when-exploring) describes how this fits with developing reusable library code.
 
 ## Mamba environments
 
 I run my notebooks from mamba environments. `analysis_env` is my usual environment for the vast majority of analysis work.
+
+When creating an environment, give it a name ending in `_env` so I can distinguish it from a project directory. For example, use `example_env` for a project called `example`.
 
 Use a focused environment when specialized software, bioinformatics tools, or unusual dependencies need a different stack. Reuse `analysis_env` when its dependencies fit the task; choose a separate environment for a concrete tool or dependency requirement.
 
